@@ -14,10 +14,10 @@ Udpit (UDP-it) is a simple chatting application using the UDP protocol. It can s
 
 This project is a school assignment. Here are the requested features:
 
-- [ ] Can send and receive messages
-- [ ] User can set destination
+- [x] Can send and receive messages
+- [x] User can set destination
 - [ ] User can set maximum fragment size
-- [ ] Shows received messages
+- [x] Shows received messages
 - [ ] Shows received fragments
 - [ ] User can select to send error fragments
 - [ ] Can send data from a file
@@ -25,9 +25,9 @@ This project is a school assignment. Here are the requested features:
 
 I added these features
 
-- [ ] Nice and usable GUI
-- [ ] User can set a name
-- [ ] Separate about and settings windows
-- [ ] Colorful message box
+- [x] Nice and usable GUI
+- [x] User can set a name
+- [x] Separate about and settings windows
+- [x] Colorful message box
 - [ ] Tests
 - [ ] Automatic port selection
