@@ -1,6 +1,6 @@
 # Protocol
 
-Here's how the messages Udpit sends and receives look.
+Here's how the messages that Udpit sends and receives look.
 
 ## Rules
 
@@ -22,4 +22,4 @@ Using these rules, here's how each fragment should look like:
 
 Therefore, fragment header has a size of **10 bytes**.
 
-The rest of the fragment is a part of the data. The data is a byte array of the user name and the message.
+The rest of the fragment is a part of the data. The data is a byte array of the user's name (exactly 32 bytes) and the message.
