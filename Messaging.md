@@ -13,3 +13,7 @@ The `Udper` receives the message string. It then tells the `Fragmenter` to fragm
 The `Fragmenter` receives the message string.
 
 Firstly, it converts this string to a byte array. It then generates a message ID (as per the [specification](https://github.com/chuckeles/Udpit/wiki/Protocol)). After that, it computes the number of fragments it will be required to send the whole message. Lastly, it creates all the fragments (the first fragment [is different](https://github.com/chuckeles/Udpit/wiki/Protocol)) and returns the list of them back to the `Udper`.
+
+## Sending
+
+The `Udper` takes the fragment list and send every fragment to the destination.
