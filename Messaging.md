@@ -24,7 +24,7 @@ The `Udper` takes the fragment list and sends every fragment to the destination.
 
 The `Udper` listener receives a fragment and gives it to the `Defragmenter`.
 
-## Defragmenter
+## Defragmentation
 
 The `Defragmenter` maintains a list for every message, identified by the message ID. This list contains every fragment received so far. It receives the fragment and puts it into an appropriate list (or creates a new one).
 
