@@ -16,4 +16,4 @@ Firstly, it converts this string to a byte array. It then generates a message ID
 
 ## Sending
 
-The `Udper` takes the fragment list and send every fragment to the destination.
+The `Udper` takes the fragment list and sends every fragment to the destination.
