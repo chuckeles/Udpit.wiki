@@ -12,7 +12,7 @@ The `Udper` receives the message string. It then tells the `Fragmenter` to fragm
 
 The `Fragmenter` receives the message string.
 
-Firstly, it converts this string to a byte array. It then generates a message ID (as per the [specification](https://github.com/chuckeles/Udpit/wiki/Protocol)). After that, it computes the number of fragments it will be required to send the whole message. Lastly, it creates all the fragments (the first fragment [is different](https://github.com/chuckeles/Udpit/wiki/Protocol)) and returns the list of them back to the `Udper`.
+Firstly, it converts this string to a byte array. It adds the user's name in bytes (and makes it exactly 32 bytes) to the beginning of the array. It then generates a message ID (as per the [specification](https://github.com/chuckeles/Udpit/wiki/Protocol)). After that, it computes the number of fragments it will be required to send the whole message. Lastly, it creates all the fragments (the first fragment [is different](https://github.com/chuckeles/Udpit/wiki/Protocol)) and returns the list of them back to the `Udper`.
 
 ## Sending
 
@@ -32,6 +32,6 @@ When the list is complete, the `Defragmenter` notifies the `Udper`.
 
 ## Completion
 
-The `Udper` receives an event about a complete message from the `Defragmenter`. It asks the `Defragmenter` for the whole message and notifies its listeners (such as the `MainForm`).
+The `Udper` receives an event about a complete message from the `Defragmenter`. It asks the `Defragmenter` for the whole message, extracts the user's name and notifies its listeners (such as the `MainForm`).
 
 The `MainForm` receives an event and displays the complete received message to the user.
