@@ -17,3 +17,21 @@ Firstly, it converts this string to a byte array. It then generates a message ID
 ## Sending
 
 The `Udper` takes the fragment list and sends every fragment to the destination.
+
+***
+
+## Receiving
+
+The `Udper` listener receives a fragment and gives it to the `Defragmenter`.
+
+## Defragmenter
+
+The `Defragmenter` maintains a list for every message, identified by the message ID. This list contains every fragment received so far. It receives the fragment and puts it into an appropriate list (or creates a new one).
+
+When the list is complete, the `Defragmenter` notifies the `Udper`.
+
+## Completion
+
+The `Udper` receives an event about a complete message from the `Defragmenter`. It asks the `Defragmenter` for the whole message and notifies its listeners (such as the `MainForm`).
+
+The `MainForm` receives an event and displays the complete received message to the user.
