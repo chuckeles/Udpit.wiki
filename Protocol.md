@@ -21,3 +21,7 @@ Using these rules, here's how each fragment should look like:
 - **2 bytes** for the fragment number
 
 - if this is the first fragment, **32 bytes** for the name
+
+Therefore, fragment header has a size of **10 bytes**. The first fragment also has the user's name, so it's header's size is **42 bytes**.
+
+The rest of the fragment is a part of the message.
