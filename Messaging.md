@@ -10,4 +10,6 @@ It all starts with the user entering a message and pressing the send button. The
 
 The `Udper` receives the message string. It then tells the `Fragmenter` to fragment the message according to the maximum fragment size.
 
-The `Fragmenter` receives the message string
+The `Fragmenter` receives the message string.
+
+Firstly, it converts this string to a byte array. It then generates a message ID (as per the [specification](https://github.com/chuckeles/Udpit/wiki/Protocol)). After that, it computes the number of fragments it will be required to send the whole message.
