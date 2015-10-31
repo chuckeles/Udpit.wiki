@@ -1,5 +1,7 @@
 # Udpit
 
+*NOTE: This documentation is about version v1.0.0. Documentation for the current version v3.0.0 is being worked on*
+
 ## Information
 
 Udpit (UDP-it) is a simple chatting application using the UDP protocol. It can send and receive text messages and files. Users are identified by names.
